@@ -1,0 +1,11 @@
+spring:
+  application:
+    name: enterprise-ai-payment-assistant
+
+server:
+  port: 8080
+
+logging:
+  level:
+    root: INFO
+    com.enterprise.paymentassistant: DEBUG
